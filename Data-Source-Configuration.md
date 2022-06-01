@@ -8,17 +8,25 @@ Only Finna-specific settings. See [RecordManager wiki](https://github.com/NatLib
 
 Setting          | Description
 :----------------|:----------------
-institutionInBuilding | Lido: Add institution information into building field. Default is false.
-collectionInBuilding  | Lido: Add collection information into building field. Default is false.
-projectIdIn960   | Marc: 960 field contains a project id. Default is false.
-categoriesIn650  | Marc: Whether 650 field contains categories (typically MARC records from MetaLib). Default is false.
-subBuilding      | Marc: Subfield code of field 852 to be indexed in building_sub_str_mv or true for 'c'. Default is false.
-itemSubBuilding  | Marc: Subfield code of field 952 to be indexed in building_sub_str_mv. Default is the value of subBuilding.
-splitTitles      | Lido: Try to split a long title to a title and a description. Default is false.
-kohaUseHomeBranch | Whether to use home branch instead of holding branch of items when kohaNormalization is used. Default is false.
-itemSubLocationInBuilding | Marc: Which subfield from 952 is used as a sub-location code. Default is empty, which means that whatever there may be in subLocationInBuilding (see above) is used. Useful when the subfield is different in 952 from the one in 852. DEPRECATED, use buildingFields instead.
-collectionFields | Marc: Colon-separated list of fields that are stored in the collection field (e.g. 852g:9528). Default is none.
+accessRestrictions | Overrides the access restrictions for records. Default is ''.
 buildingFields   | Marc: Like the generic buildingFields setting, but default is to use fields 852b and 952b for main location and subLocationInBuilding and itemSubLocationInBuilding for the sublocation. If specified, overrides holdingsInBuilding, subLocationInBuilding and itemSubLocationInBuilding.
-signumLabel      | EAD3: unit id label that defines the id used for subtitle.
+categoriesIn650  | Marc: Whether 650 field contains categories (typically MARC records from MetaLib). Default is false.
+collectionFields | Marc: Colon-separated list of fields that are stored in the collection field (e.g. 852g:9528). Default is none.
+collectionInBuilding  | Lido: Add collection information into building field. Default is false.
 defaultDisplayLanguage | LIDO: Language code to prioritize.
+institutionInBuilding | Lido: Add institution information into building field. Default is false.
+itemSubBuilding  | Marc: Subfield code of field 952 to be indexed in building_sub_str_mv. Default is the value of subBuilding.
+itemSubLocationInBuilding | Marc: Which subfield from 952 is used as a sub-location code. Default is empty, which means that whatever there may be in subLocationInBuilding (see above) is used. Useful when the subfield is different in 952 from the one in 852. DEPRECATED, use buildingFields instead.
+kohaUseHomeBranch | Whether to use home branch instead of holding branch of items when kohaNormalization is used. Default is false.
+projectIdIn960   | Marc: 960 field contains a project id. Default is false.
+signumLabel      | EAD3: unit id label that defines the id used for subtitle.
+splitTitles      | Lido: Try to split a long title to a title and a description. Default is false.
+subBuilding      | Marc: Subfield code of field 852 to be indexed in building_sub_str_mv or true for 'c'. Default is false.
+
+
+
+
+
+
+
 
