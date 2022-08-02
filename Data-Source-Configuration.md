@@ -23,6 +23,9 @@ signumLabel      | EAD3: unit id label that defines the id used for subtitle.
 splitTitles      | Lido: Try to split a long title to a title and a description. Default is false.
 subBuilding      | Marc: Subfield code of field 852 to be indexed in building_sub_str_mv or true for 'c'. Default is false.
 indexHierarchies | Lido: Whether to index hierarchy fields. Default is false.
+online           | Force all records to be available online (true) or not available online (false).
+freeOnline       | Force all records to be freely available online (true) or not freely available online (false).
+freeOnlineDefault | Default value to use if the record does not indicate whether it's freely available online. Default is true.
 
 
 
