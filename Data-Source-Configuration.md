@@ -14,6 +14,7 @@ categoriesIn650  | Marc: Whether 650 field contains categories (typically MARC r
 collectionFields | Marc: Colon-separated list of fields that are stored in the collection field (e.g. 852g:9528). Default is none.
 collectionInBuilding  | Lido: Add collection information into building field. Default is false.
 defaultDisplayLanguage | LIDO: Language code to prioritize.
+enrichTitleWithYearRange | EAD3: Append a year range into 'title_full', 'title_sort', 'title', 'title_short' fields. Options are: "always" = Always add year range to end of a title. "never" = Do not add year range to end of a title. "no_year_exists" = If any year is found from the title then do not add. "no_match_exists" = If any of the given years in unitDateRange are found from the title, then do not add.  "no_matches_exist" = If all of the given years in unitDateRange are found from the title, then do not add.
 institutionInBuilding | Lido: Add institution information into building field. Default is false.
 itemSubBuilding  | Marc: Subfield code of field 952 to be indexed in building_sub_str_mv. Default is the value of subBuilding.
 itemSubLocationInBuilding | Marc: Which subfield from 952 is used as a sub-location code. Default is empty, which means that whatever there may be in subLocationInBuilding (see above) is used. Useful when the subfield is different in 952 from the one in 852. DEPRECATED, use buildingFields instead.
