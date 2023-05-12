@@ -19,7 +19,7 @@ institutionInBuilding | Lido: Add institution information into building field. D
 itemSubBuilding  | Marc: Subfield code of field 952 to be indexed in building_sub_str_mv. Default is the value of subBuilding.
 itemSubLocationInBuilding | Marc: Which subfield from 952 is used as a sub-location code. Default is empty, which means that whatever there may be in subLocationInBuilding (see above) is used. Useful when the subfield is different in 952 from the one in 852. DEPRECATED, use buildingFields instead.
 kohaUseHomeBranch | Whether to use home branch instead of holding branch of items when kohaNormalization is used. Default is false.
-projectIdIn960   | Marc: 960 field contains a project id. Default is false.
+projectIdIn960   | MARC: 960 field contains a project id. Default is false.
 signumLabel      | EAD3: unit id label that defines the id used for subtitle.
 splitTitles      | Lido: Try to split a long title to a title and a description. Default is false.
 subBuilding      | Marc: Subfield code of field 852 to be indexed in building_sub_str_mv or true for 'c'. Default is false.
@@ -27,6 +27,7 @@ indexHierarchies | Lido: Whether to index hierarchy fields. Default is false.
 online           | Force all records to be available online (true) or not available online (false).
 freeOnline       | Force all records to be freely available online (true) or not freely available online (false).
 freeOnlineDefault | Default value to use if the record does not indicate whether it's freely available online. Default is true.
+classifications  | MARC: Additional classifications to index. Format is `092ab=prefix:093a=other`.
 
 
 
