@@ -21,7 +21,6 @@ itemSubLocationInBuilding | Marc: Which subfield from 952 is used as a sub-locat
 kohaUseHomeBranch | Whether to use home branch instead of holding branch of items when kohaNormalization is used. Default is false.
 projectIdIn960   | MARC: 960 field contains a project id. Default is false.
 signumLabel      | EAD3: unit id label that defines the id used for subtitle.
-splitTitles      | Lido: Try to split a long title to a title and a description. Default is false.
 subBuilding      | Marc: Subfield code of field 852 to be indexed in building_sub_str_mv or true for 'c'. Default is false.
 indexHierarchies | Lido: Whether to index hierarchy fields. Default is false.
 online           | Force all records to be available online (true) or not available online (false).
